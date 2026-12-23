@@ -1,0 +1,22 @@
+
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    container_name: insureease-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: insureease
+      POSTGRES_USER: insureease_user
+      POSTGRES_PASSWORD: insureease_local_2026
+    ports:
+      - "5433:5432"
+    volumes:
+      - insureease_postgres_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U insureease_user -d insureease"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  insureease_postgres_data:
