@@ -1,0 +1,560 @@
+{
+  "dataset_name": "InsureEase AI ? Held-Out Insurance RAG Evaluation Set",
+  "dataset_version": "1.0",
+  "evaluation_type": "held_out",
+  "evaluated_at": "2026-12-24T16:55:51.043462+00:00",
+  "total_questions": 13,
+  "top_k": 5,
+  "overall_metrics": {
+    "hit_rate_at_5": 0.5384615384615384,
+    "recall_at_5": 0.5384615384615384,
+    "mrr_at_5": 0.21153846153846154
+  },
+  "metrics_by_insurer": {
+    "Care Health": {
+      "hit_rate_at_5": 0.25,
+      "recall_at_5": 0.25,
+      "mrr_at_5": 0.08333333333333333
+    },
+    "HDFC ERGO": {
+      "hit_rate_at_5": 0.6666666666666666,
+      "recall_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.3333333333333333
+    },
+    "Niva Bupa": {
+      "hit_rate_at_5": 0.6666666666666666,
+      "recall_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.25
+    },
+    "Star Health": {
+      "hit_rate_at_5": 0.6666666666666666,
+      "recall_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.2222222222222222
+    }
+  },
+  "question_results": [
+    {
+      "id": "CARE-H01",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "What is the maximum air ambulance benefit under Care Supreme, and how is it applied?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 31,
+          "similarity": 0.6330934166908264
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 23,
+          "similarity": 0.6297095417976379
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 5,
+          "similarity": 0.6242781505418937
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 15,
+          "similarity": 0.6090941429138184
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 33,
+          "similarity": 0.5853257353700919
+        }
+      ]
+    },
+    {
+      "id": "CARE-H02",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "Which systems of medicine are included under the AYUSH treatment benefit, and what is the coverage limit?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 18,
+          "similarity": 0.7296911695507521
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 18,
+          "similarity": 0.6924104484197391
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 10,
+          "similarity": 0.6279815809715736
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 1,
+          "similarity": 0.6213761753253991
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 3,
+          "similarity": 0.6213439888162612
+        }
+      ]
+    },
+    {
+      "id": "CARE-H03",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "What medical expenses are covered under the Care Supreme organ donor benefit?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "relevant_ranks": [
+          3,
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 19,
+          "similarity": 0.727495507747204
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 19,
+          "similarity": 0.69830473075481
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 20,
+          "similarity": 0.624234207111442
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 3,
+          "similarity": 0.6044661042412468
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 11,
+          "similarity": 0.5755959749221843
+        }
+      ]
+    },
+    {
+      "id": "CARE-H04",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "How much cumulative bonus does Care Supreme provide each year, and what is its maximum limit?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 27,
+          "similarity": 0.6668499509438913
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 21,
+          "similarity": 0.6114349547456194
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 22,
+          "similarity": 0.5860584902219618
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 21,
+          "similarity": 0.5367993276357452
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 15,
+          "similarity": 0.5332224527961749
+        }
+      ]
+    },
+    {
+      "id": "HDFC-H01",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "How does the Plus Benefit increase the base cover over the first two policy years, and does it depend on claims?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "relevant_ranks": [
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 17,
+          "similarity": 0.7743361726798922
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 4,
+          "similarity": 0.7637380502380117
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 69,
+          "similarity": 0.5767424702644348
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.5318108163105506
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 66,
+          "similarity": 0.5292589664459229
+        }
+      ]
+    },
+    {
+      "id": "HDFC-H02",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "Which traditional and alternative medicine systems are covered under the AYUSH benefit of Optima Secure?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "relevant_ranks": [
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.5488457679748535
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 10,
+          "similarity": 0.6329435110092163
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 66,
+          "similarity": 0.40597614645957947
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 3,
+          "similarity": 0.5506831407546997
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.39039117097854614
+        }
+      ]
+    },
+    {
+      "id": "HDFC-H03",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "Under what circumstances does Optima Secure cover emergency air ambulance transportation?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 62,
+          "similarity": 0.5797820592186421
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.5347204208374023
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 66,
+          "similarity": 0.5135151147842407
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 66,
+          "similarity": 0.5090898275375366
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 61,
+          "similarity": 0.4988164604415628
+        }
+      ]
+    },
+    {
+      "id": "NIVA-H01",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "What conditions apply to AYUSH hospitalization claims under ReAssure 2.0?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "relevant_ranks": [
+          2,
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 1,
+          "similarity": 0.7238486409187317
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 6,
+          "similarity": 0.6951808929443359
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 1,
+          "similarity": 0.614627480506897
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 6,
+          "similarity": 0.6087381476915997
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 1,
+          "similarity": 0.5919210314750671
+        }
+      ]
+    },
+    {
+      "id": "NIVA-H02",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "What are the road and air ambulance coverage limits under ReAssure 2.0?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "relevant_ranks": [
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 1,
+          "similarity": 0.6388274050457844
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 5,
+          "similarity": 0.6018053767913131
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 2,
+          "similarity": 0.5693967002989838
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 2,
+          "similarity": 0.5578573942184488
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 10,
+          "similarity": 0.5102756607203888
+        }
+      ]
+    },
+    {
+      "id": "NIVA-H03",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "What is the annual health check-up allowance under ReAssure 2.0 for individual and family floater policies?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 2,
+          "similarity": 0.6412050127983093
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 1,
+          "similarity": 0.6205516087680107
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 10,
+          "similarity": 0.6160214772211636
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 7,
+          "similarity": 0.6057540052230395
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 8,
+          "similarity": 0.591127872467041
+        }
+      ]
+    },
+    {
+      "id": "STAR-H01",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "Which AYUSH treatment systems are covered under Star Comprehensive, and which require prior approval?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 3,
+          "similarity": 0.6779564811017239
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 2,
+          "similarity": 0.6239409446716309
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 2,
+          "similarity": 0.6179694165009619
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 9,
+          "similarity": 0.6124093532562256
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 2,
+          "similarity": 0.5848369002342224
+        }
+      ]
+    },
+    {
+      "id": "STAR-H02",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "What is the air ambulance reimbursement limit under Star Comprehensive per hospitalization and per policy year?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "relevant_ranks": [
+          3
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 3,
+          "similarity": 0.6552614970427332
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 11,
+          "similarity": 0.647994239568539
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 6,
+          "similarity": 0.6464789913153974
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 3,
+          "similarity": 0.6370335411141381
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 12,
+          "similarity": 0.6126570884185164
+        }
+      ]
+    },
+    {
+      "id": "STAR-H03",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "How is the additional Sum Insured under the Star Comprehensive organ donor benefit limited, and who can use it?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "relevant_ranks": [
+          3
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 39,
+          "similarity": 0.6654603084647484
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 11,
+          "similarity": 0.5793912238064066
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 6,
+          "similarity": 0.5757134809664808
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 11,
+          "similarity": 0.5747687131442174
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 4,
+          "similarity": 0.5638678333838095
+        }
+      ]
+    }
+  ]
+}

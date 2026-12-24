@@ -228,7 +228,7 @@ function App() {
             />
           )}
 
-          {page === "assistant" && <Assistant />}
+          {page === "assistant" && <Assistant documents={documents} />}
 
           {page === "compare" && (
             <ComparePlans
@@ -449,9 +449,12 @@ function StatCard({
   );
 }
 
-function Assistant() {
+
+function Assistant({ documents }: { documents: UploadedDocument[] }) {
   const [question, setQuestion] = useState("");
   const [insurer, setInsurer] = useState("");
+  const [mode, setMode] = useState<"curated" | "uploaded">("curated");
+  const [selectedUploadId, setSelectedUploadId] = useState("");
   const [result, setResult] = useState<RagResponse | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -461,6 +464,11 @@ function Assistant() {
 
     if (prompt.length < 3 || loading) return;
 
+    if (mode === "uploaded" && !selectedUploadId) {
+      setError("Please select an uploaded document first.");
+      return;
+    }
+
     setQuestion(prompt);
     setLoading(true);
     setError("");
@@ -469,16 +477,14 @@ function Assistant() {
     try {
       const response = await askQuestion(
         prompt,
-        insurer || undefined
+        mode === "curated" ? insurer || undefined : undefined,
+        mode === "uploaded" ? selectedUploadId : undefined
       );
 
       setResult(response);
     } catch (err) {
       setError(
-        getErrorMessage(
-          err,
-          "Unable to process your question."
-        )
+        getErrorMessage(err, "Unable to process your question.")
       );
     } finally {
       setLoading(false);
@@ -506,21 +512,79 @@ function Assistant() {
           </div>
         </div>
 
-        <label className="field-label" htmlFor="insurer-filter">
-          Filter by insurer <span>Optional</span>
+        <label className="field-label" htmlFor="rag-mode">
+          Search in
         </label>
 
         <select
-          id="insurer-filter"
-          value={insurer}
-          onChange={(e) => setInsurer(e.target.value)}
+          id="rag-mode"
+          value={mode}
+          onChange={(e) => {
+            setMode(e.target.value as "curated" | "uploaded");
+            setResult(null);
+            setError("");
+          }}
         >
-          <option value="">All indexed insurers</option>
-          <option value="care_health">Care Health</option>
-          <option value="hdfc_ergo">HDFC ERGO</option>
-          <option value="star_health">Star Health</option>
-          <option value="niva_bupa">Niva Bupa</option>
+          <option value="curated">Curated policy library</option>
+          <option value="uploaded">Specific uploaded document</option>
         </select>
+
+        {mode === "curated" ? (
+          <>
+            <label className="field-label" htmlFor="insurer-filter">
+              Filter by insurer <span>Optional</span>
+            </label>
+
+            <select
+              id="insurer-filter"
+              value={insurer}
+              onChange={(e) => setInsurer(e.target.value)}
+            >
+              <option value="">All indexed insurers</option>
+              <option value="care_health">Care Health</option>
+              <option value="hdfc_ergo">HDFC ERGO</option>
+              <option value="star_health">Star Health</option>
+              <option value="niva_bupa">Niva Bupa</option>
+            </select>
+          </>
+        ) : (
+          <>
+            <label className="field-label" htmlFor="uploaded-document">
+              Select uploaded document
+            </label>
+
+            <select
+              id="uploaded-document"
+              value={selectedUploadId}
+              onChange={(e) => {
+                setSelectedUploadId(e.target.value);
+                setResult(null);
+                setError("");
+              }}
+            >
+              <option value="">Choose a document</option>
+
+              {documents.map((doc) => (
+                <option key={doc.upload_id} value={doc.upload_id}>
+                  {doc.filename} — {doc.insurer} / {doc.product}
+                </option>
+              ))}
+            </select>
+
+            {documents.length === 0 && (
+              <p className="muted-copy">
+                No uploaded documents found. Upload a PDF in My documents
+                first.
+              </p>
+            )}
+
+            {selectedUploadId && (
+              <p className="field-hint">
+                Answers will be retrieved only from the selected document.
+              </p>
+            )}
+          </>
+        )}
 
         <label className="field-label" htmlFor="question-input">
           Your question
@@ -530,7 +594,11 @@ function Assistant() {
           id="question-input"
           value={question}
           onChange={(e) => setQuestion(e.target.value)}
-          placeholder="For example: What is the pre-hospitalization coverage under Care Supreme?"
+          placeholder={
+            mode === "uploaded"
+              ? "Ask something about your selected PDF..."
+              : "For example: What is the pre-hospitalization coverage under Care Supreme?"
+          }
           rows={4}
           onKeyDown={(e) => {
             if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) {
@@ -544,7 +612,11 @@ function Assistant() {
 
           <button
             className="primary-button"
-            disabled={loading || question.trim().length < 3}
+            disabled={
+              loading ||
+              question.trim().length < 3 ||
+              (mode === "uploaded" && !selectedUploadId)
+            }
             onClick={() => void submit()}
           >
             {loading ? (
@@ -630,6 +702,7 @@ function Assistant() {
     </div>
   );
 }
+
 
 function ComparePlans({
   comparison,

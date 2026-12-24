@@ -1,0 +1,205 @@
+{
+  "dataset_name": "InsureEase AI ? Held-Out Insurance RAG Evaluation Set",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "CARE-H01",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "What is the maximum air ambulance benefit under Care Supreme, and how is it applied?",
+      "reference_answer": "The air ambulance benefit is up to ?5 lakh per year and applies on an individual basis. For a floater policy, the average number of healthy days attained by all insured members is considered for the associated wellness calculation.",
+      "expected_sources": [
+        {
+          "document": "brochure.pdf",
+          "pdf_page": 3
+        }
+      ],
+      "ground_truth_evidence": "Air Ambulance: Up to 5 lacs per year. This benefit will be applicable on Individual basis."
+    },
+    {
+      "id": "CARE-H02",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "Which systems of medicine are included under the AYUSH treatment benefit, and what is the coverage limit?",
+      "reference_answer": "In-patient and day-care treatment under Ayurveda, Yoga, Naturopathy, Siddha, Unani and Homeopathy is covered up to the Sum Insured.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 3
+        }
+      ],
+      "ground_truth_evidence": "Ayush Treatment - In-patient Care/ Day Care Treatment taken for Ayurveda, yoga, Naturopathy, Sidha, Unani and Homeopathy, covered up to Sum insured."
+    },
+    {
+      "id": "CARE-H03",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "What medical expenses are covered under the Care Supreme organ donor benefit?",
+      "reference_answer": "Medical expenses incurred in respect of the donor for organ transplant surgery are covered up to the Sum Insured. However, pre- and post-hospitalization expenses and other medical expenses of the donor consequent to harvesting are excluded under the cited policy wording.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 3
+        },
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 20
+        }
+      ],
+      "ground_truth_evidence": "The Customer Information Sheet covers medical expenses incurred in respect of the donor for organ transplant surgery up to Sum Insured. The policy wording excludes donor pre- and post-hospitalization expenses and other medical expenses consequent to harvesting."
+    },
+    {
+      "id": "CARE-H04",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "How much cumulative bonus does Care Supreme provide each year, and what is its maximum limit?",
+      "reference_answer": "The cumulative bonus is 50% of the Sum Insured per year, up to a maximum of 100% of the Sum Insured.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 3
+        }
+      ],
+      "ground_truth_evidence": "Cumulative Bonus: 50% of Sum Insured per year, maximum up to 100% of Sum Insured."
+    },
+    {
+      "id": "HDFC-H01",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "How does the Plus Benefit increase the base cover over the first two policy years, and does it depend on claims?",
+      "reference_answer": "The Plus Benefit automatically increases the base cover by 50% after one year and 100% after two years, irrespective of claims made.",
+      "expected_sources": [
+        {
+          "document": "brochure.pdf",
+          "pdf_page": 4
+        }
+      ],
+      "ground_truth_evidence": "The base cover automatically increases by 50% after 1 year and 100% after 2 years, irrespective of any claims made."
+    },
+    {
+      "id": "HDFC-H02",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "Which traditional and alternative medicine systems are covered under the AYUSH benefit of Optima Secure?",
+      "reference_answer": "The policy covers in-patient treatment under Ayurveda, Yoga, Naturopathy, Unani, Siddha and Homeopathy.",
+      "expected_sources": [
+        {
+          "document": "brochure.pdf",
+          "pdf_page": 10
+        }
+      ],
+      "ground_truth_evidence": "Optima Secure covers in-patient care treatment expenses under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy."
+    },
+    {
+      "id": "HDFC-H03",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "Under what circumstances does Optima Secure cover emergency air ambulance transportation?",
+      "reference_answer": "Emergency air ambulance expenses are covered when emergency care requires immediate and rapid transportation that ground transport cannot provide, from the site of first occurrence of the illness or accident to the nearest hospital. The transportation must be advised in writing by a medical practitioner, medically necessary treatment must be unavailable at the location, and the provider must be a registered entity in India. The applicable maximum is the amount specified in the policy schedule.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 16
+        }
+      ],
+      "ground_truth_evidence": "The policy wording specifies emergency transportation by airplane or helicopter when ground transportation cannot provide the required rapid transport, from the site of first occurrence to the nearest hospital. It also specifies written medical advice, unavailability of medically necessary treatment at the location, a registered Indian provider, and a maximum as per the policy schedule."
+    },
+    {
+      "id": "NIVA-H01",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "What conditions apply to AYUSH hospitalization claims under ReAssure 2.0?",
+      "reference_answer": "In-patient treatment under Ayurveda, Yoga, Naturopathy, Unani, Siddha and Homeopathy in an AYUSH hospital is covered up to the Sum Assured. Claims under Yoga and Naturopathy require prior approval from the company. The minimum admission period for AYUSH treatment in an AYUSH hospital is 24 hours.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 6
+        }
+      ],
+      "ground_truth_evidence": "AYUSH in-patient expenses are payable up to the Sum Assured. Claims under Yoga and Naturopathy require prior approval. The cited wording specifies a minimum 24-hour admission for AYUSH treatment in an AYUSH hospital."
+    },
+    {
+      "id": "NIVA-H02",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "What are the road and air ambulance coverage limits under ReAssure 2.0?",
+      "reference_answer": "Road ambulance is covered up to the Sum Insured. Air ambulance is covered up to ?2,50,000 per hospitalization.",
+      "expected_sources": [
+        {
+          "document": "brochure.pdf",
+          "pdf_page": 2
+        }
+      ],
+      "ground_truth_evidence": "Road Ambulance: Covered up to Sum Insured. Air Ambulance: up to INR 2,50,000 per Hospitalisation."
+    },
+    {
+      "id": "NIVA-H03",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "What is the annual health check-up allowance under ReAssure 2.0 for individual and family floater policies?",
+      "reference_answer": "The allowance is ?500 for every ?1 lakh of Base Sum Insured, subject to a maximum of ?5,000 per insured person for an individual policy and ?10,000 per policy for a family floater.",
+      "expected_sources": [
+        {
+          "document": "brochure.pdf",
+          "pdf_page": 2
+        }
+      ],
+      "ground_truth_evidence": "Annual Health Checkup: For defined list of tests; up to INR 500 for every INR 1 Lac Base Sum Insured. Individual: Maximum INR 5,000 per Insured; Family Floater: Maximum INR 10,000 per policy."
+    },
+    {
+      "id": "STAR-H01",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "Which AYUSH treatment systems are covered under Star Comprehensive, and which require prior approval?",
+      "reference_answer": "In-patient treatment under Ayurveda, Unani, Siddha and Homeopathy in an AYUSH hospital is payable up to the Sum Insured. Claims under Yoga and Naturopathy require prior approval from the company.",
+      "expected_sources": [
+        {
+          "document": "brochure.pdf",
+          "pdf_page": 4
+        }
+      ],
+      "ground_truth_evidence": "Ayurveda, Unani, Siddha and Homeopathy are payable up to Sum Insured. Claims under Yoga and Naturopathy require prior approval from the company."
+    },
+    {
+      "id": "STAR-H02",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "What is the air ambulance reimbursement limit under Star Comprehensive per hospitalization and per policy year?",
+      "reference_answer": "Air ambulance expenses are reimbursable up to ?2,50,000 per hospitalization, subject to a maximum of ?5,00,000 per policy year and an admissible hospitalization claim.",
+      "expected_sources": [
+        {
+          "document": "brochure.pdf",
+          "pdf_page": 6
+        }
+      ],
+      "ground_truth_evidence": "Subject to an admissible hospitalization claim, air ambulance expenses are reimbursable up to ?2,50,000 per hospitalization, not exceeding ?5,00,000 per policy year."
+    },
+    {
+      "id": "STAR-H03",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "How is the additional Sum Insured under the Star Comprehensive organ donor benefit limited, and who can use it?",
+      "reference_answer": "The coverage limit is over and above the policy's Limit of Coverage and can extend up to the basic Sum Insured. This additional Sum Insured can be used by the donor, not by the insured person.",
+      "expected_sources": [
+        {
+          "document": "brochure.pdf",
+          "pdf_page": 6
+        }
+      ],
+      "ground_truth_evidence": "The coverage limit is over and above the Limit of Coverage and up to the basic Sum Insured. This additional Sum Insured can be utilized by the Donor and not by the Insured Person."
+    }
+  ]
+}

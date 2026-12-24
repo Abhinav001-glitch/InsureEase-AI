@@ -1,0 +1,1674 @@
+{
+  "dataset_name": "InsureEase AI — Insurance RAG Evaluation Set",
+  "dataset_version": "1.0",
+  "evaluated_at": "2026-12-24T11:36:23.204182+00:00",
+  "total_questions": 40,
+  "top_k": 5,
+  "overall_metrics": {
+    "hit_rate_at_5": 0.9,
+    "recall_at_5": 0.9,
+    "mrr_at_5": 0.6683333333333333
+  },
+  "metrics_by_insurer": {
+    "Care Health": {
+      "hit_rate_at_5": 0.9,
+      "recall_at_5": 0.9,
+      "mrr_at_5": 0.575
+    },
+    "HDFC ERGO": {
+      "hit_rate_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.95
+    },
+    "Niva Bupa": {
+      "hit_rate_at_5": 0.9,
+      "recall_at_5": 0.9,
+      "mrr_at_5": 0.8
+    },
+    "Star Health": {
+      "hit_rate_at_5": 0.8,
+      "recall_at_5": 0.8,
+      "mrr_at_5": 0.34833333333333333
+    }
+  },
+  "question_results": [
+    {
+      "id": "CARE-01",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "What are the room rent and ICU charge limits under the base Care Supreme policy?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "relevant_ranks": [
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 11,
+          "similarity": 0.7130547336903386
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 20,
+          "similarity": 0.7067805456911554
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 24,
+          "similarity": 0.6883093079967556
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 58,
+          "similarity": 0.6494997770488672
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 14,
+          "similarity": 0.6344735840276738
+        }
+      ]
+    },
+    {
+      "id": "CARE-02",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "How many days of pre-hospitalization medical expenses are covered?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 17,
+          "similarity": 0.7316477734832642
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 9,
+          "similarity": 0.6731103658676147
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 2,
+          "similarity": 0.6667580207134485
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 9,
+          "similarity": 0.6197463274002075
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 11,
+          "similarity": 0.6069513325066179
+        }
+      ]
+    },
+    {
+      "id": "CARE-03",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "How long are post-hospitalization medical expenses covered?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "relevant_ranks": [
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 17,
+          "similarity": 0.7144346663018875
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 9,
+          "similarity": 0.7007979154586792
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 11,
+          "similarity": 0.6308644193926118
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 18,
+          "similarity": 0.6263701915740967
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 9,
+          "similarity": 0.5678622126579285
+        }
+      ]
+    },
+    {
+      "id": "CARE-04",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "What is the initial waiting period for illnesses under Care Supreme?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 11,
+          "similarity": 0.6379928208593845
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 24,
+          "similarity": 0.5900086301549748
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 36,
+          "similarity": 0.5846605548464932
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 56,
+          "similarity": 0.5820083271260077
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 34,
+          "similarity": 0.5664225479112547
+        }
+      ]
+    },
+    {
+      "id": "CARE-05",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "What is the standard waiting period for listed named ailments?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "relevant_ranks": [
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 24,
+          "similarity": 0.6331296623117346
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 24,
+          "similarity": 0.608733187544373
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 34,
+          "similarity": 0.5440525684325366
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 11,
+          "similarity": 0.542629984460475
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 36,
+          "similarity": 0.48058799024891996
+        }
+      ]
+    },
+    {
+      "id": "CARE-06",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "After how long are pre-existing diseases covered under the standard Care Supreme terms?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 11,
+          "similarity": 0.5989454270666371
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 35,
+          "similarity": 0.5825728328395795
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 34,
+          "similarity": 0.5688681520380833
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 24,
+          "similarity": 0.568788035204879
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 36,
+          "similarity": 0.5634004398107044
+        }
+      ]
+    },
+    {
+      "id": "CARE-07",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "Are day-care procedures covered if hospitalization is less than 24 hours?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "relevant_ranks": [
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 2,
+          "similarity": 0.6866879053897926
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 6,
+          "similarity": 0.6144919029181072
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 5,
+          "similarity": 0.5789773464202881
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 16,
+          "similarity": 0.5767266750335693
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 6,
+          "similarity": 0.5452625751495361
+        }
+      ]
+    },
+    {
+      "id": "CARE-08",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "When does Care Supreme cover domiciliary hospitalization at home?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "relevant_ranks": [
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 56,
+          "similarity": 0.648242434964036
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 18,
+          "similarity": 0.5621283315343669
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 55,
+          "similarity": 0.5593930412062358
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 23,
+          "similarity": 0.5524636177740335
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 33,
+          "similarity": 0.5412159400816003
+        }
+      ]
+    },
+    {
+      "id": "CARE-09",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "How often can the base sum insured be reinstated through Unlimited Automatic Recharge?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 22,
+          "similarity": 0.63814369667433
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 21,
+          "similarity": 0.5648151636123657
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 32,
+          "similarity": 0.5378762483596802
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 22,
+          "similarity": 0.5375895820611476
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 46,
+          "similarity": 0.5363633036613464
+        }
+      ]
+    },
+    {
+      "id": "CARE-10",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "question": "What co-payment applies under the Smart Select optional benefit when treatment is taken outside listed hospitals?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 23,
+          "similarity": 0.6829086731130688
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 4,
+          "similarity": 0.6534323898892181
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 33,
+          "similarity": 0.6533499761417542
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 31,
+          "similarity": 0.594376767016843
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 52,
+          "similarity": 0.576590640050454
+        }
+      ]
+    },
+    {
+      "id": "HDFC-01",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "What is the room rent limit under the Optima Secure plan variant?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "relevant_ranks": [
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.5603567885927214
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 61,
+          "similarity": 0.558149917180841
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 26,
+          "similarity": 0.7069204624342655
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 27,
+          "similarity": 0.6460050766461997
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 26,
+          "similarity": 0.6291653734943059
+        }
+      ]
+    },
+    {
+      "id": "HDFC-02",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "How are ICU charges covered under the Optima Secure plan variant?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1,
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 61,
+          "similarity": 0.6495544523266296
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 61,
+          "similarity": 0.5178566862430173
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 27,
+          "similarity": 0.6636157631874084
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 27,
+          "similarity": 0.6528949348393133
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.4887746572494507
+        }
+      ]
+    },
+    {
+      "id": "HDFC-03",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "How many days of pre-hospitalization expenses are covered under Optima Secure?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1,
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.6785009311736198
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.6357978961347291
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 27,
+          "similarity": 0.7920655012130794
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 27,
+          "similarity": 0.7891349792480525
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 9,
+          "similarity": 0.7683479785919244
+        }
+      ]
+    },
+    {
+      "id": "HDFC-04",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "How many days of post-hospitalization expenses are covered under Optima Secure?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1,
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.649878978729248
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.6373936533927917
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 9,
+          "similarity": 0.7721049921450037
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 27,
+          "similarity": 0.7714164989342406
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 27,
+          "similarity": 0.7578243757591037
+        }
+      ]
+    },
+    {
+      "id": "HDFC-05",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "Are day-care treatments covered under my: Optima Secure?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 62,
+          "similarity": 0.567773563630179
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.5199268746419633
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 66,
+          "similarity": 0.510859309332453
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.510793774676695
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 66,
+          "similarity": 0.5081251556798732
+        }
+      ]
+    },
+    {
+      "id": "HDFC-06",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "What is the Automatic Restore Benefit limit in the Optima Secure plan chart?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 66,
+          "similarity": 0.5760764479637146
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 69,
+          "similarity": 0.5722069144248962
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.5121421813964844
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.5110225677490234
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 5,
+          "similarity": 0.656596740687089
+        }
+      ]
+    },
+    {
+      "id": "HDFC-07",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "What pre-existing disease waiting-period modification options are shown in the plan chart?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.5684314627390238
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 30,
+          "similarity": 0.6368805223320992
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.44035944698098695
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 69,
+          "similarity": 0.39905227434012003
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 31,
+          "similarity": 0.5577856233375521
+        }
+      ]
+    },
+    {
+      "id": "HDFC-08",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "Does the plan offer an optional aggregate deductible, and what deductible choices are listed for Optima Secure?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 66,
+          "similarity": 0.6673852601784205
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.5542500220090121
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.526622348637021
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 69,
+          "similarity": 0.5255650847476657
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 61,
+          "similarity": 0.5231094617051858
+        }
+      ]
+    },
+    {
+      "id": "HDFC-09",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "What does the Unlimited Restore add-on provide?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 69,
+          "similarity": 0.5036906750109995
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 18,
+          "similarity": 0.5395857256527463
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 66,
+          "similarity": 0.3730474821641292
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 67,
+          "similarity": 0.30541143070953547
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 14,
+          "similarity": 0.46532998875766984
+        }
+      ]
+    },
+    {
+      "id": "HDFC-10",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "question": "What expenses does the Parenthood add-on cover, and what waiting period is stated?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 69,
+          "similarity": 0.571114148431174
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 34,
+          "similarity": 0.5366473357870383
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 61,
+          "similarity": 0.3676523943154584
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 63,
+          "similarity": 0.3448888659477234
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 4,
+          "similarity": 0.5036256905048299
+        }
+      ]
+    },
+    {
+      "id": "NIVA-01",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "What is the minimum hospitalization duration for a covered treatment under ReAssure 2.0?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 5,
+          "similarity": 0.6572216945058615
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 2,
+          "similarity": 0.632397789728576
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 1,
+          "similarity": 0.6206625884968816
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 15,
+          "similarity": 0.6196802300500733
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 12,
+          "similarity": 0.6172650824347188
+        }
+      ]
+    },
+    {
+      "id": "NIVA-02",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "How many days of pre- and post-hospitalization expenses are covered?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "relevant_ranks": [
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 4,
+          "similarity": 0.687286278226563
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 1,
+          "similarity": 0.6598684591094145
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 26,
+          "similarity": 0.6077088064887055
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 8,
+          "similarity": 0.58575029926748
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 4,
+          "similarity": 0.5836888129618413
+        }
+      ]
+    },
+    {
+      "id": "NIVA-03",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "When can the annual health check-up benefit be used, and is reimbursement allowed?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 7,
+          "similarity": 0.6946462342775653
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 14,
+          "similarity": 0.5353044825429342
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 1,
+          "similarity": 0.5308704339420278
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 2,
+          "similarity": 0.5063913758759879
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 14,
+          "similarity": 0.5003370642260236
+        }
+      ]
+    },
+    {
+      "id": "NIVA-04",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "What triggers ReAssure Forever and how long does the unlimited sum insured feature remain active?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "relevant_ranks": [
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 1,
+          "similarity": 0.7310924312146803
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 7,
+          "similarity": 0.6971071181957196
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 8,
+          "similarity": 0.6409022403032258
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 8,
+          "similarity": 0.6347635577548614
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 20,
+          "similarity": 0.6284844688032751
+        }
+      ]
+    },
+    {
+      "id": "NIVA-05",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "How does the Lock the Clock feature work?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1,
+          2,
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 8,
+          "similarity": 0.1959143164208943
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 8,
+          "similarity": 0.14366899208200068
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 9,
+          "similarity": 0.13194554650945878
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 8,
+          "similarity": 0.12019708781259753
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 2,
+          "similarity": 0.11010106085526217
+        }
+      ]
+    },
+    {
+      "id": "NIVA-06",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "What is the specified disease or procedure waiting period, and what exceptions are stated?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1,
+          2
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 15,
+          "similarity": 0.5856516855178295
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 15,
+          "similarity": 0.5627629328597469
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 14,
+          "similarity": 0.5461042848887623
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 5,
+          "similarity": 0.5366015434265137
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 3,
+          "similarity": 0.5284163636913092
+        }
+      ]
+    },
+    {
+      "id": "NIVA-07",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "What is the maximum ReAssure+ payout for a single claim?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 7,
+          "similarity": 0.6978115827497396
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 1,
+          "similarity": 0.6579813172839502
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 9,
+          "similarity": 0.6080987091005629
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 5,
+          "similarity": 0.6061163056880892
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 23,
+          "similarity": 0.5976087334622462
+        }
+      ]
+    },
+    {
+      "id": "NIVA-08",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "Which room categories can be selected through Room Type Modification, and how are ICU charges treated?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 14,
+          "similarity": 0.5453311746917755
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 3,
+          "similarity": 0.4766620709501471
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 26,
+          "similarity": 0.4421188235282929
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 30,
+          "similarity": 0.37684319157343027
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 30,
+          "similarity": 0.33706175276453176
+        }
+      ]
+    },
+    {
+      "id": "NIVA-09",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "Which expenses count toward the annual aggregate deductible?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 14,
+          "similarity": 0.4681312758844338
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 5,
+          "similarity": 0.46165323714575646
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 10,
+          "similarity": 0.4046929237429553
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 26,
+          "similarity": 0.393559717748149
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 13,
+          "similarity": 0.37076676662166386
+        }
+      ]
+    },
+    {
+      "id": "NIVA-10",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "question": "Are maternity expenses covered under the standard ReAssure 2.0 exclusions?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 17,
+          "similarity": 0.6983544050666348
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 3,
+          "similarity": 0.5433154650550565
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 1,
+          "similarity": 0.5319664478302002
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 16,
+          "similarity": 0.5299457591804418
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 3,
+          "similarity": 0.5207765698432922
+        }
+      ]
+    },
+    {
+      "id": "STAR-01",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "How many days of pre-hospitalization medical expenses are covered?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.2,
+        "relevant_ranks": [
+          5
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 6,
+          "similarity": 0.6714967088999337
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 8,
+          "similarity": 0.5822317004203796
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 37,
+          "similarity": 0.5755155682563782
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 13,
+          "similarity": 0.5720398596537074
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 3,
+          "similarity": 0.5686044692993164
+        }
+      ]
+    },
+    {
+      "id": "STAR-02",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "How long are post-hospitalization medical expenses covered?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.2,
+        "relevant_ranks": [
+          5
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 6,
+          "similarity": 0.6726146535507063
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 4,
+          "similarity": 0.621510922908783
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 13,
+          "similarity": 0.5957938610253891
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 8,
+          "similarity": 0.5946822762489319
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 3,
+          "similarity": 0.5483065843582153
+        }
+      ]
+    },
+    {
+      "id": "STAR-03",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "Are day-care procedures requiring less than 24 hours of hospitalization covered?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "relevant_ranks": [
+          3
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 4,
+          "similarity": 0.6120946820946157
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 3,
+          "similarity": 0.5590993428767129
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 3,
+          "similarity": 0.5560180213440654
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 9,
+          "similarity": 0.52329891642345
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 12,
+          "similarity": 0.5081739113019872
+        }
+      ]
+    },
+    {
+      "id": "STAR-04",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "What room category is specified in the policy's financial limits?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "relevant_ranks": [
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 8,
+          "similarity": 0.538526200319613
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 7,
+          "similarity": 0.467341903764978
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 19,
+          "similarity": 0.44853240865082955
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 10,
+          "similarity": 0.4402105319123517
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 14,
+          "similarity": 0.4387450887268707
+        }
+      ]
+    },
+    {
+      "id": "STAR-05",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "What is the initial waiting period for illnesses?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "relevant_ranks": [
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 4,
+          "similarity": 0.5788943767547607
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 44,
+          "similarity": 0.5370779037475586
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 30,
+          "similarity": 0.5322491209358511
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 8,
+          "similarity": 0.5308821760556526
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 31,
+          "similarity": 0.509942352771759
+        }
+      ]
+    },
+    {
+      "id": "STAR-06",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "What is the standard waiting period for pre-existing diseases?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 30,
+          "similarity": 0.578603242552483
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 4,
+          "similarity": 0.5728473324846249
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 44,
+          "similarity": 0.5643037634258028
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 8,
+          "similarity": 0.5589969158172766
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 31,
+          "similarity": 0.5513559045023844
+        }
+      ]
+    },
+    {
+      "id": "STAR-07",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "How does the automatic restoration of sum insured work?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 13,
+          "similarity": 0.6604485725287026
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 2,
+          "similarity": 0.6324501098781639
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 17,
+          "similarity": 0.5782427945894977
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 16,
+          "similarity": 0.5265246598095145
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 8,
+          "similarity": 0.5158641915483283
+        }
+      ]
+    },
+    {
+      "id": "STAR-08",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "When does the 10% co-payment apply based on the insured person's age?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_ranks": [
+          1
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 39,
+          "similarity": 0.639238715171814
+        },
+        {
+          "filename": "brochure.pdf",
+          "page_number": 4,
+          "similarity": 0.6166962385177612
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 13,
+          "similarity": 0.5689864158630371
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 16,
+          "similarity": 0.5065463781356812
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 19,
+          "similarity": 0.4864116907119751
+        }
+      ]
+    },
+    {
+      "id": "STAR-09",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "How early must hospitalization be notified for emergency and planned admissions?",
+      "metrics": {
+        "hit": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "relevant_ranks": [
+          4
+        ]
+      },
+      "retrieved_sources": [
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 4,
+          "similarity": 0.5016143768544701
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 37,
+          "similarity": 0.485255927726274
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 37,
+          "similarity": 0.4727046207961674
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 14,
+          "similarity": 0.4579436233110876
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 38,
+          "similarity": 0.4257577403928203
+        }
+      ]
+    },
+    {
+      "id": "STAR-10",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "question": "What conditions apply to the delivery benefit waiting period and eligibility?",
+      "metrics": {
+        "hit": 0,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0,
+        "relevant_ranks": []
+      },
+      "retrieved_sources": [
+        {
+          "filename": "brochure.pdf",
+          "page_number": 8,
+          "similarity": 0.5348641872406006
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 8,
+          "similarity": 0.5174934247143991
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 16,
+          "similarity": 0.5119268894195557
+        },
+        {
+          "filename": "customer_information_sheet.pdf",
+          "page_number": 8,
+          "similarity": 0.5085619688034058
+        },
+        {
+          "filename": "policy_wording.pdf",
+          "page_number": 31,
+          "similarity": 0.48689091205596924
+        }
+      ]
+    }
+  ]
+}

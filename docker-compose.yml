@@ -7,7 +7,7 @@ services:
     environment:
       POSTGRES_DB: insureease
       POSTGRES_USER: insureease_user
-      POSTGRES_PASSWORD: insureease_local_2026
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in root .env}
     ports:
       - "5433:5432"
     volumes:

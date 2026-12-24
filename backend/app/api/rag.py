@@ -8,6 +8,12 @@ router = APIRouter(prefix="/api/rag", tags=["RAG"])
 
 
 class QuestionRequest(BaseModel):
+    upload_id: str | None = Field(
+        default=None,
+        min_length=32,
+        max_length=32,
+        description="Optional upload ID to search one uploaded document"
+    )
     question: str = Field(
         min_length=3,
         max_length=1000,
@@ -27,6 +33,7 @@ def ask(request: QuestionRequest):
 
     try:
         result = ask_question(
+            upload_id=request.upload_id,
             question=request.question,
             insurer=request.insurer,
             top_k=request.top_k

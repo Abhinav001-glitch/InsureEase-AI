@@ -1,0 +1,608 @@
+{
+  "dataset_name": "InsureEase AI — Insurance RAG Evaluation Set",
+  "version": "1.0",
+  "description": "40 document-grounded evaluation questions, 10 for each curated insurer/product. PDF page numbers refer to the PDF page numbers in data/raw, not printed footer page numbers.",
+  "count": 40,
+  "questions": [
+    {
+      "id": "CARE-01",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "What are the room rent and ICU charge limits under the base Care Supreme policy?",
+      "reference_answer": "The policy wording states that the eligible room rent/room category has no limit and ICU charges have no limit, unless an optional room-rent modification is selected in the policy schedule.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 20
+        }
+      ],
+      "ground_truth_evidence": "Eligible Room Rent or Room Category is 'No limit'; eligible ICU Charges are 'No limit'."
+    },
+    {
+      "id": "CARE-02",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "How many days of pre-hospitalization medical expenses are covered?",
+      "reference_answer": "Medically necessary expenses related to the same illness or injury are covered for 60 days immediately before hospital admission, subject to an admissible hospitalization claim.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 17
+        }
+      ],
+      "ground_truth_evidence": "For a period of 60 days immediately prior to the date of admission."
+    },
+    {
+      "id": "CARE-03",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "How long are post-hospitalization medical expenses covered?",
+      "reference_answer": "Medically necessary expenses related to the same illness or injury are covered for 180 days immediately after discharge, subject to the policy conditions and an admissible hospitalization claim.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 18
+        }
+      ],
+      "ground_truth_evidence": "For a period of 180 days immediately after the date of discharge."
+    },
+    {
+      "id": "CARE-04",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "What is the initial waiting period for illnesses under Care Supreme?",
+      "reference_answer": "The initial waiting period is 30 days for illnesses. It does not apply to accidents; the customer information sheet also notes the continuous-renewal exception.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 11
+        }
+      ],
+      "ground_truth_evidence": "Initial waiting Period: 30 days for all illnesses (not applicable in case of continuous renewal or accidents)."
+    },
+    {
+      "id": "CARE-05",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "What is the standard waiting period for listed named ailments?",
+      "reference_answer": "The standard waiting period for listed named ailments is 24 months, unless the applicable optional modification is selected.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 11
+        }
+      ],
+      "ground_truth_evidence": "Specific Waiting periods: 24 months for listed Named Ailments."
+    },
+    {
+      "id": "CARE-06",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "After how long are pre-existing diseases covered under the standard Care Supreme terms?",
+      "reference_answer": "Pre-existing diseases are covered after 36 months of continuous coverage under the standard terms, subject to disclosure, acceptance and policy conditions. An optional modification may reduce the period.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 11
+        }
+      ],
+      "ground_truth_evidence": "Pre-existing diseases: Covered after 36 months."
+    },
+    {
+      "id": "CARE-07",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "Are day-care procedures covered if hospitalization is less than 24 hours?",
+      "reference_answer": "Yes. All eligible day-care treatments are covered up to the sum insured when treatment is completed in less than 24 hours because of technological advancement and would otherwise have required inpatient hospitalization.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 16
+        }
+      ],
+      "ground_truth_evidence": "All Day Care Treatments; treatment period does not exceed 24 hours and would otherwise require inpatient admission."
+    },
+    {
+      "id": "CARE-08",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "When does Care Supreme cover domiciliary hospitalization at home?",
+      "reference_answer": "Domiciliary hospitalization is covered when medically necessary treatment is taken at home because the patient cannot be moved to a hospital or no hospital room is available, and the treatment continues for more than three consecutive days.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 18
+        }
+      ],
+      "ground_truth_evidence": "Domiciliary hospitalization continues for a period exceeding 3 consecutive days; definition lists inability to move the patient or non-availability of a hospital room."
+    },
+    {
+      "id": "CARE-09",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "How often can the base sum insured be reinstated through Unlimited Automatic Recharge?",
+      "reference_answer": "The customer information sheet describes Unlimited Automatic Recharge as reinstating the base sum insured unlimited times during the policy year, for related or unrelated illnesses.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 3
+        }
+      ],
+      "ground_truth_evidence": "Base Sum Insured is reinstated unlimited times during the Policy Year; available for unrelated or same illness."
+    },
+    {
+      "id": "CARE-10",
+      "insurer": "Care Health",
+      "product_name": "Care Supreme",
+      "policy_uin": "CHIHLIP27061V032627",
+      "question": "What co-payment applies under the Smart Select optional benefit when treatment is taken outside listed hospitals?",
+      "reference_answer": "If Smart Select is opted and treatment is taken at a hospital not listed under the Smart Select list, a 20% co-payment applies to the claim, in addition to any other applicable co-payment.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 23
+        }
+      ],
+      "ground_truth_evidence": "Treatment in hospitals other than those listed under Annexure III attracts a 20% co-payment."
+    },
+    {
+      "id": "HDFC-01",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "What is the room rent limit under the Optima Secure plan variant?",
+      "reference_answer": "For the Optima Secure plan variant, room rent is covered at actuals, subject to the policy schedule and applicable terms. This is distinct from the Optima Select variant, which has a single-private-room limit in the plan chart.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 61
+        }
+      ],
+      "ground_truth_evidence": "Plan chart: Optima Secure room rent — At Actuals; Optima Select — up to Single Private room."
+    },
+    {
+      "id": "HDFC-02",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "How are ICU charges covered under the Optima Secure plan variant?",
+      "reference_answer": "ICU charges are covered at actuals under the Optima Secure plan variant, subject to the policy terms and schedule.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 61
+        }
+      ],
+      "ground_truth_evidence": "Plan chart: Optima Secure ICU — At Actuals."
+    },
+    {
+      "id": "HDFC-03",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "How many days of pre-hospitalization expenses are covered under Optima Secure?",
+      "reference_answer": "The plan chart provides 60 days of pre-hospitalization expenses for Optima Secure.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 63
+        }
+      ],
+      "ground_truth_evidence": "Pre-Hospitalization: 60 days under Optima Secure."
+    },
+    {
+      "id": "HDFC-04",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "How many days of post-hospitalization expenses are covered under Optima Secure?",
+      "reference_answer": "The plan chart provides 180 days of post-hospitalization expenses for Optima Secure.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 63
+        }
+      ],
+      "ground_truth_evidence": "Post-Hospitalization: 180 days under Optima Secure."
+    },
+    {
+      "id": "HDFC-05",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "Are day-care treatments covered under my: Optima Secure?",
+      "reference_answer": "Yes. Day-care treatment is covered up to the sum insured under the plan chart.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 62
+        }
+      ],
+      "ground_truth_evidence": "Day Care Treatment: Covered up to sum insured."
+    },
+    {
+      "id": "HDFC-06",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "What is the Automatic Restore Benefit limit in the Optima Secure plan chart?",
+      "reference_answer": "The Automatic Restore Benefit is equal to 100% of the base sum insured under the Optima Secure plan chart.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 66
+        }
+      ],
+      "ground_truth_evidence": "Automatic Restore Benefit: Equal to 100% of Base Sum Insured."
+    },
+    {
+      "id": "HDFC-07",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "What pre-existing disease waiting-period modification options are shown in the plan chart?",
+      "reference_answer": "The optional PED waiting-period modification is shown as 1 year or 2 years, subject to availability, selection and the policy schedule.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 67
+        }
+      ],
+      "ground_truth_evidence": "PED wait period modification (Optional): 1 year / 2 year."
+    },
+    {
+      "id": "HDFC-08",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "Does the plan offer an optional aggregate deductible, and what deductible choices are listed for Optima Secure?",
+      "reference_answer": "Yes. The plan chart lists an optional aggregate deductible for Optima Secure with choices of ₹10,000, ₹25,000, ₹50,000, ₹1 lakh, ₹2 lakh, ₹3 lakh, ₹5 lakh, ₹10 lakh, ₹20 lakh and ₹25 lakh.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 66
+        }
+      ],
+      "ground_truth_evidence": "Aggregate Deductible (Optional): 10K/25K/50K/1L/2L/3L/5L/10L/20L/25L."
+    },
+    {
+      "id": "HDFC-09",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "What does the Unlimited Restore add-on provide?",
+      "reference_answer": "The Unlimited Restore add-on provides unlimited restoration in a policy year.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 69
+        }
+      ],
+      "ground_truth_evidence": "Unlimited Restore (Add on): Provides unlimited restoration in a Policy Year."
+    },
+    {
+      "id": "HDFC-10",
+      "insurer": "HDFC ERGO",
+      "product_name": "my: Optima Secure",
+      "policy_uin": "HDFHLIP26058V082526",
+      "question": "What expenses does the Parenthood add-on cover, and what waiting period is stated?",
+      "reference_answer": "The Parenthood add-on covers maternity expenses, embryo-freezing costs and IVF treatments after a waiting period of two years.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 69
+        }
+      ],
+      "ground_truth_evidence": "Parenthood: Covers Maternity Expenses, Embryo freezing costs and IVF treatments post waiting period of 2 years."
+    },
+    {
+      "id": "NIVA-01",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "What is the minimum hospitalization duration for a covered treatment under ReAssure 2.0?",
+      "reference_answer": "The policy states that hospitalization expenses are covered when the insured is admitted for two hours or more. AYUSH treatment in an AYUSH hospital requires a minimum of 24 hours.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 6
+        }
+      ],
+      "ground_truth_evidence": "Admitted for 2 hours or more; minimum 24 hours for AYUSH treatment in an AYUSH Hospital."
+    },
+    {
+      "id": "NIVA-02",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "How many days of pre- and post-hospitalization expenses are covered?",
+      "reference_answer": "The customer information sheet states 60 days before hospitalization and 180 days after hospitalization, up to the sum insured.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 1
+        }
+      ],
+      "ground_truth_evidence": "Expenses before and after hospitalization: 60 and 180 days respectively, up to Sum Insured."
+    },
+    {
+      "id": "NIVA-03",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "When can the annual health check-up benefit be used, and is reimbursement allowed?",
+      "reference_answer": "It is available once every policy year from day one. Tests must be booked through the insurer's digital assets and the benefit is cashless only; reimbursement is not allowed.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 7
+        }
+      ],
+      "ground_truth_evidence": "Available once every Policy Year, from day 1; ONLY on cashless and no reimbursement is allowed."
+    },
+    {
+      "id": "NIVA-04",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "What triggers ReAssure Forever and how long does the unlimited sum insured feature remain active?",
+      "reference_answer": "The first paid claim in the life of the policy triggers ReAssure Forever. Once triggered, it remains for life provided the policy is renewed without a break.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 7
+        }
+      ],
+      "ground_truth_evidence": "The first paid claim in the life of the policy triggers ReAssure Forever; stays for life provided policy is renewed without break."
+    },
+    {
+      "id": "NIVA-05",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "How does the Lock the Clock feature work?",
+      "reference_answer": "The insured person's entry age is locked when the policy is purchased until a claim is paid. After a claim is paid, renewal premiums are based on the insured person's then-current age and subsequent age bands.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 8
+        }
+      ],
+      "ground_truth_evidence": "Age is locked at entry until a claim is paid; after a paid claim premium is based on current age."
+    },
+    {
+      "id": "NIVA-06",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "What is the specified disease or procedure waiting period, and what exceptions are stated?",
+      "reference_answer": "The waiting period is 24 months of continuous coverage. The policy states that accident claims are covered from day one and cancer is covered after a 30-day waiting period.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 15
+        }
+      ],
+      "ground_truth_evidence": "24 months of continuous coverage; accident covered from day 1; cancer covered after 30-day waiting period."
+    },
+    {
+      "id": "NIVA-07",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "What is the maximum ReAssure+ payout for a single claim?",
+      "reference_answer": "The policy note states that ReAssure+ pays up to the base sum insured for any single claim.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 7
+        }
+      ],
+      "ground_truth_evidence": "Maximum amount ReAssure+ pays for any single claim is up to Base Sum Insured."
+    },
+    {
+      "id": "NIVA-08",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "Which room categories can be selected through Room Type Modification, and how are ICU charges treated?",
+      "reference_answer": "The policy says the insured may choose a Single Private Room or a Sharing Room. Irrespective of the selected room type, ICU admission is paid up to the base sum insured.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 14
+        }
+      ],
+      "ground_truth_evidence": "Choose between a Single Private Room and a Sharing Room; ICU admission always paid up to Base Sum Insured."
+    },
+    {
+      "id": "NIVA-09",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "Which expenses count toward the annual aggregate deductible?",
+      "reference_answer": "The deductible applies to expenses for reaching a hospital, hospitalization, pre- and post-hospitalization, home care or domiciliary treatment, and organ-donor expenses. The policy lists several benefits to which it does not apply, including annual health check-up, Live Healthy, second medical opinion, shared accommodation cash, e-consultation, personal accident and hospital daily cash.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 14
+        }
+      ],
+      "ground_truth_evidence": "Annual Aggregate Deductible applies to listed hospital, pre/post, home-care/domiciliary and organ-donor expenses; stated exclusions include health check-up and listed ancillary benefits."
+    },
+    {
+      "id": "NIVA-10",
+      "insurer": "Niva Bupa",
+      "product_name": "ReAssure 2.0",
+      "policy_uin": "NBHHLIP27054V032627",
+      "question": "Are maternity expenses covered under the standard ReAssure 2.0 exclusions?",
+      "reference_answer": "Maternity expenses are listed as an exclusion, including childbirth-related medical expenses and miscarriage or lawful medical termination of pregnancy during the policy period, except ectopic pregnancy.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 17
+        }
+      ],
+      "ground_truth_evidence": "Maternity Expenses exclusion; exception for ectopic pregnancy."
+    },
+    {
+      "id": "STAR-01",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "How many days of pre-hospitalization medical expenses are covered?",
+      "reference_answer": "Medical expenses incurred up to 60 days before the date of hospitalization are covered, subject to the policy terms.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 3
+        }
+      ],
+      "ground_truth_evidence": "Pre-Hospitalization: Medical Expenses incurred up to 60 days prior to hospitalization."
+    },
+    {
+      "id": "STAR-02",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "How long are post-hospitalization medical expenses covered?",
+      "reference_answer": "Medical expenses are covered for 90 days from the date of discharge, subject to the policy terms.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 3
+        }
+      ],
+      "ground_truth_evidence": "Post-Hospitalization: Medical expenses incurred for a period of 90 days from date of discharge."
+    },
+    {
+      "id": "STAR-03",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "Are day-care procedures requiring less than 24 hours of hospitalization covered?",
+      "reference_answer": "Yes. The customer information sheet states that all day-care procedures requiring less than 24 hours of hospitalization are covered.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 3
+        }
+      ],
+      "ground_truth_evidence": "Day Care Treatment: All day care procedures requiring less than 24 hours of hospitalization."
+    },
+    {
+      "id": "STAR-04",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "What room category is specified in the policy's financial limits?",
+      "reference_answer": "The customer information sheet specifies a Private Single A/C room as the room-category limit.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 10
+        }
+      ],
+      "ground_truth_evidence": "Room category: Private Single A/C room."
+    },
+    {
+      "id": "STAR-05",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "What is the initial waiting period for illnesses?",
+      "reference_answer": "The initial waiting period is 30 days from the first policy commencement date, except for claims arising from accidents. The document also states an exception where the insured has continuous coverage for more than twelve months.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 8
+        }
+      ],
+      "ground_truth_evidence": "Illness within 30 days from first policy commencement is excluded except accidents; exclusion does not apply if continuous coverage exceeds twelve months."
+    },
+    {
+      "id": "STAR-06",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "What is the standard waiting period for pre-existing diseases?",
+      "reference_answer": "Pre-existing diseases and their direct complications are excluded until 36 months of continuous coverage have expired, subject to disclosure and acceptance by the insurer.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 10
+        }
+      ],
+      "ground_truth_evidence": "Pre-existing disease: excluded until expiry of 36 months of continuous coverage; subject to declaration and acceptance."
+    },
+    {
+      "id": "STAR-07",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "How does the automatic restoration of sum insured work?",
+      "reference_answer": "The basic sum insured is automatically restored by 100% once during the policy period after exhaustion of the basic sum insured and accrued cumulative bonus. The restored amount can be used for a subsequent hospitalization, including for an illness for which a prior claim was made.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 13
+        }
+      ],
+      "ground_truth_evidence": "Automatic Restoration: 100% of Basic Sum Insured immediately upon exhaustion of Basic Sum Insured and accrued Cumulative Bonus, once during Policy Period; can be used for same illness."
+    },
+    {
+      "id": "STAR-08",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "When does the 10% co-payment apply based on the insured person's age?",
+      "reference_answer": "A 10% co-payment applies to each claim for insured persons whose age at entry is 61 years or above. It does not apply to people who entered before age 61 and renew continuously without a break.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 39
+        }
+      ],
+      "ground_truth_evidence": "10% of each claim for entry age 61+; not applicable to those who entered before 61 and renew continuously."
+    },
+    {
+      "id": "STAR-09",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "How early must hospitalization be notified for emergency and planned admissions?",
+      "reference_answer": "Emergency hospitalization must be notified within 24 hours of hospitalization. Planned hospitalization must be notified at least 48 hours before the proposed treatment or admission.",
+      "expected_sources": [
+        {
+          "document": "customer_information_sheet.pdf",
+          "pdf_page": 14
+        }
+      ],
+      "ground_truth_evidence": "Emergency: within 24 hours; planned: at least 48 hours prior."
+    },
+    {
+      "id": "STAR-10",
+      "insurer": "Star Health",
+      "product_name": "Star Comprehensive Insurance Policy",
+      "policy_uin": "SHAHLIP26044V092526",
+      "question": "What conditions apply to the delivery benefit waiting period and eligibility?",
+      "reference_answer": "The delivery benefit has a 24-month waiting period. Both the insured person and spouse must be covered continuously for 24 months, and the policy wording limits the benefit to a maximum of two deliveries during the insured person's lifetime.",
+      "expected_sources": [
+        {
+          "document": "policy_wording.pdf",
+          "pdf_page": 14
+        }
+      ],
+      "ground_truth_evidence": "24-month waiting period; both self and spouse covered continuously for 24 months; maximum of 2 deliveries in lifetime."
+    }
+  ]
+}

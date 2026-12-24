@@ -12,3 +12,7 @@ pypdf
 httpx
 pytest
 openai
+
+sentence-transformers
+
+numpy

@@ -79,10 +79,12 @@ export interface UploadedDocument {
 export async function askQuestion(
   question: string,
   insurer?: string,
+  uploadId?: string,
 ): Promise<RagResponse> {
   const response = await api.post("/api/rag/ask", {
     question,
     insurer: insurer || null,
+    upload_id: uploadId || null,
     top_k: 5,
   });
 
